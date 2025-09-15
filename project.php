@@ -10,7 +10,9 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-
+    <?php include "navbar.php"; 
+    
+    ?>
   <header class="site-header">
     <div class="container">
       <h1>Our Projects</h1>
